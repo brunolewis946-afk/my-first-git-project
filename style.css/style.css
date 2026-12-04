@@ -10,6 +10,7 @@ body{
     display:flex;
     justify-content: center;
     align-content: center;
+    overflow: hidden;
 
     background:linear-gradient(
         45deg,
@@ -18,22 +19,50 @@ body{
         tomato,
         teal
     );
-    background-size: 400% 400%;
-    animation: gradientMove 8s ease infinite;
 
 }
-@keyframes gradientMove{
- 0%{
-    background-position:0% 50%;
+ h1{
+    color:white;
+    font: size 50px;
+    font-size: arial,sans-serif;
+    z-index: 2;
+
+
  }
- 50%{
-    background-position: 100% 50%;
+ .ocean{
+    position:absolute;
+    width:200%;
+    height:200%;
+    top:60%;
+    left:-50%;
 
-}
-100%{
-    background-position: 0% 50%;
-}
-}
+ }
+
+
+ .wave{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius:43%;
+    animation: waveMove 12s linear infinite;
+
+ }
+ .wave1{
+    background-color:rgba(0, 119, 182, 0.4);
+    animation-duration:20s;
+
+ }
+
+ @keyframes wavemove{
+    from{
+        transform:rotate(odeg);
+
+    }
+    to{
+        transform: rotate(360deg);
+        
+    }
+ }
 
 
 
